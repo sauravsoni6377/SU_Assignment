@@ -1,0 +1,32 @@
+{
+  "overall_fad": 11243.4526,
+  "interpretation": "High \u2014 significant audio degradation",
+  "n_orig_frames": 1128,
+  "n_conv_frames": 1128,
+  "per_pair": [
+    {
+      "pair": "female_old_to_female_young",
+      "fad": 15069.1889
+    },
+    {
+      "pair": "female_old_to_male_young",
+      "fad": 14523.8935
+    },
+    {
+      "pair": "female_young_to_male_old",
+      "fad": 27586.4026
+    },
+    {
+      "pair": "male_old_to_female_young",
+      "fad": 10218.0606
+    },
+    {
+      "pair": "male_old_to_male_young",
+      "fad": 4484.1162
+    },
+    {
+      "pair": "male_young_to_female_old",
+      "fad": 7670.4526
+    }
+  ]
+}

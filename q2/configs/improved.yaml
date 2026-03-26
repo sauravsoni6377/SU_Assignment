@@ -1,0 +1,49 @@
+# VAE Disentangler — proposed improvement
+# Replaces the auto-encoder bottleneck with a Variational Auto-encoder.
+# Asymmetric β penalties (β_env > β_spk) compress the environment
+# representation more strongly, reducing the need for the MAPC loss.
+#
+# Train with: python train.py --config configs/improved.yaml \
+#                             --backbone_ckpt results/baseline_best.pt
+
+mode: disentangler
+use_vae: true
+
+data:
+  root:         ./data/librispeech
+  train_split:  train-clean-100
+  eval_split:   test-clean
+  sample_rate:  16000
+  segment_ms:   2000.0
+  augment:      true
+  num_workers:  2
+
+model:
+  n_mels:    80
+  emb_dim:   256
+  latent_dim: 128             # 64 speaker + 64 environment
+  grl_alpha:  1.0
+  beta_spk:   0.5             # weak KL on speaker code (preserve identity)
+  beta_env:   2.0             # strong KL on environment code (compress it)
+
+train:
+  epochs:          15
+  batch_size:      32
+  lr:              0.0008     # slightly lower LR for VAE stability
+  weight_decay:    1.0e-5
+  lr_step_epochs:  6
+  lr_gamma:        0.5
+  num_workers:     2
+  use_angular:     true
+  use_corr:        false      # KL terms already decorrelate; drop MAPC
+  lambdas:
+    spk:    1.0
+    recons: 1.0
+    envenv: 1.0
+    envspk: 0.5
+    corr:   0.0
+
+output:
+  dir: ./results
+
+device: auto

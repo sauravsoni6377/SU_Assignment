@@ -1,0 +1,66 @@
+{
+  "pairs": [
+    {
+      "src": "male_old",
+      "tgt": "female_young",
+      "f0_orig": 95.8,
+      "f0_conv": 149.5,
+      "f0_expected": 230.0,
+      "f0_error": 80.5,
+      "content_preservation": 0.7729,
+      "sdr_db": -3.009999990463257
+    },
+    {
+      "src": "male_young",
+      "tgt": "female_old",
+      "f0_orig": 131.1,
+      "f0_conv": 153.8,
+      "f0_expected": 180.0,
+      "f0_error": 26.2,
+      "content_preservation": 0.9324,
+      "sdr_db": -3.0
+    },
+    {
+      "src": "female_young",
+      "tgt": "male_old",
+      "f0_orig": 231.9,
+      "f0_conv": 149.5,
+      "f0_expected": 95.0,
+      "f0_error": 54.5,
+      "content_preservation": 0.7743,
+      "sdr_db": -3.009999990463257
+    },
+    {
+      "src": "female_old",
+      "tgt": "male_young",
+      "f0_orig": 181.8,
+      "f0_conv": 153.8,
+      "f0_expected": 130.0,
+      "f0_error": 23.8,
+      "content_preservation": 0.8303,
+      "sdr_db": -3.009999990463257
+    },
+    {
+      "src": "male_old",
+      "tgt": "male_young",
+      "f0_orig": 95.8,
+      "f0_conv": 111.9,
+      "f0_expected": 130.0,
+      "f0_error": 18.1,
+      "content_preservation": 0.9494,
+      "sdr_db": -3.069999933242798
+    },
+    {
+      "src": "female_old",
+      "tgt": "female_young",
+      "f0_orig": 181.8,
+      "f0_conv": 205.1,
+      "f0_expected": 230.0,
+      "f0_error": 24.9,
+      "content_preservation": 0.9514,
+      "sdr_db": -3.009999990463257
+    }
+  ],
+  "avg_content_preservation": 0.8684,
+  "avg_f0_error_hz": 38.0
+}

@@ -1,0 +1,88 @@
+{
+  "documentation_debt": {
+    "gender": {
+      "missing": 407,
+      "pct": 8.14
+    },
+    "age": {
+      "missing": 1433,
+      "pct": 28.66
+    },
+    "accent": {
+      "missing": 2248,
+      "pct": 44.96
+    },
+    "duration_s": {
+      "missing": 0,
+      "pct": 0.0
+    },
+    "up_votes": {
+      "missing": 0,
+      "pct": 0.0
+    },
+    "down_votes": {
+      "missing": 0,
+      "pct": 0.0
+    },
+    "__overall__": {
+      "missing": 4088,
+      "pct": 13.626666666666667
+    }
+  },
+  "representation_bias": {
+    "gender": {
+      "counts": {
+        "male": 3391,
+        "female": 886,
+        "other": 179,
+        "prefer_not_to_say": 137
+      },
+      "shannon_entropy": 1.1147,
+      "evenness": 0.5574,
+      "dominance_ratio": 3.8273
+    },
+    "age": {
+      "counts": {
+        "twenties": 1168,
+        "thirties": 1123,
+        "forties": 543,
+        "fifties": 276,
+        "teens": 183,
+        "sixties": 177,
+        "seventies": 97
+      },
+      "shannon_entropy": 2.3277,
+      "evenness": 0.8291,
+      "dominance_ratio": 1.0401
+    },
+    "accent": {
+      "counts": {
+        "us": 929,
+        "england": 422,
+        "australia": 197,
+        "canada": 185,
+        "scotland": 151,
+        "ireland": 143,
+        "india": 133,
+        "philippines": 107,
+        "singapore": 89,
+        "newzealand": 87,
+        "malaysia": 86,
+        "hongkong": 80,
+        "wales": 67,
+        "african": 56,
+        "bermuda": 20
+      },
+      "shannon_entropy": 3.2415,
+      "evenness": 0.8297,
+      "dominance_ratio": 2.2014
+    },
+    "duration_by_gender": {
+      "female": 5.099,
+      "male": 5.096,
+      "other": 4.695,
+      "prefer_not_to_say": 5.4
+    },
+    "accent_underrepresented": 1
+  }
+}

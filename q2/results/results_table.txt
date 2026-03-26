@@ -1,0 +1,8 @@
+Model                        Test Set       EER (%)    minDCF
+-------------------------------------------------------------
++AE Disentangler             clean            14.50    0.5020
++AE Disentangler             noisy@10dB       15.90    0.7380
++VAE Disentangler            clean            15.95    0.7120
++VAE Disentangler            noisy@10dB       21.30    0.8280
+Baseline (TDNN)              clean             9.00    0.4590
+Baseline (TDNN)              noisy@10dB       20.65    0.8990

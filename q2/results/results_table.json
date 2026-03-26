@@ -1,0 +1,26 @@
+{
+  "Baseline (TDNN)|clean": {
+    "eer": 8.999999999991,
+    "min_dcf": 0.458999999999541
+  },
+  "+AE Disentangler|clean": {
+    "eer": 14.4999999999855,
+    "min_dcf": 0.501999999999498
+  },
+  "+VAE Disentangler|clean": {
+    "eer": 15.94999999998405,
+    "min_dcf": 0.711999999999288
+  },
+  "Baseline (TDNN)|noisy@10dB": {
+    "eer": 20.64999999997935,
+    "min_dcf": 0.8989999999991011
+  },
+  "+AE Disentangler|noisy@10dB": {
+    "eer": 15.899999999984098,
+    "min_dcf": 0.737999999999262
+  },
+  "+VAE Disentangler|noisy@10dB": {
+    "eer": 21.2999999999787,
+    "min_dcf": 0.827999999999172
+  }
+}

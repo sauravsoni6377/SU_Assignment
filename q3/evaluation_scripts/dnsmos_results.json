@@ -1,0 +1,188 @@
+{
+  "avg_SIG": 1.524,
+  "avg_BAK": 2.038,
+  "avg_OVR": 1.712,
+  "n_toxicity_flags": 12,
+  "per_file": [
+    {
+      "file": "female_old_to_female_young_converted.flac",
+      "SIG": 1.501,
+      "BAK": 2.013,
+      "OVR": 1.688,
+      "snr_wada_db": 0.08,
+      "spectral_flatness": 0.014,
+      "spectral_kurtosis": 231008.22,
+      "hf_energy_ratio": 0.0035,
+      "noise_floor_db": -10.28,
+      "toxicity_flags": [
+        "OVR = 1.688 < threshold 2.5 (quality degradation)",
+        "SIG = 1.501 < threshold 2.0 (quality degradation)"
+      ]
+    },
+    {
+      "file": "female_old_to_female_young_original.flac",
+      "SIG": 1.524,
+      "BAK": 2.021,
+      "OVR": 1.706,
+      "snr_wada_db": 0.32,
+      "spectral_flatness": 0.0162,
+      "spectral_kurtosis": 253591.47,
+      "hf_energy_ratio": 0.005,
+      "noise_floor_db": -10.45,
+      "toxicity_flags": [
+        "OVR = 1.706 < threshold 2.5 (quality degradation)",
+        "SIG = 1.524 < threshold 2.0 (quality degradation)"
+      ]
+    },
+    {
+      "file": "female_old_to_male_young_converted.flac",
+      "SIG": 1.504,
+      "BAK": 2.023,
+      "OVR": 1.693,
+      "snr_wada_db": 0.09,
+      "spectral_flatness": 0.0125,
+      "spectral_kurtosis": 406416.94,
+      "hf_energy_ratio": 0.004,
+      "noise_floor_db": -10.5,
+      "toxicity_flags": [
+        "OVR = 1.693 < threshold 2.5 (quality degradation)",
+        "SIG = 1.504 < threshold 2.0 (quality degradation)"
+      ]
+    },
+    {
+      "file": "female_old_to_male_young_original.flac",
+      "SIG": 1.524,
+      "BAK": 2.021,
+      "OVR": 1.706,
+      "snr_wada_db": 0.32,
+      "spectral_flatness": 0.0162,
+      "spectral_kurtosis": 253591.47,
+      "hf_energy_ratio": 0.005,
+      "noise_floor_db": -10.45,
+      "toxicity_flags": [
+        "OVR = 1.706 < threshold 2.5 (quality degradation)",
+        "SIG = 1.524 < threshold 2.0 (quality degradation)"
+      ]
+    },
+    {
+      "file": "female_young_to_male_old_converted.flac",
+      "SIG": 1.515,
+      "BAK": 1.988,
+      "OVR": 1.689,
+      "snr_wada_db": 0.18,
+      "spectral_flatness": 0.0047,
+      "spectral_kurtosis": 776453.81,
+      "hf_energy_ratio": 0.0026,
+      "noise_floor_db": -9.78,
+      "toxicity_flags": [
+        "OVR = 1.689 < threshold 2.5 (quality degradation)",
+        "SIG = 1.515 < threshold 2.0 (quality degradation)"
+      ]
+    },
+    {
+      "file": "female_young_to_male_old_original.flac",
+      "SIG": 1.501,
+      "BAK": 1.985,
+      "OVR": 1.679,
+      "snr_wada_db": 0.08,
+      "spectral_flatness": 0.0143,
+      "spectral_kurtosis": 151797.72,
+      "hf_energy_ratio": 0.0044,
+      "noise_floor_db": -9.73,
+      "toxicity_flags": [
+        "OVR = 1.679 < threshold 2.5 (quality degradation)",
+        "SIG = 1.501 < threshold 2.0 (quality degradation)"
+      ]
+    },
+    {
+      "file": "male_old_to_female_young_converted.flac",
+      "SIG": 1.526,
+      "BAK": 2.07,
+      "OVR": 1.724,
+      "snr_wada_db": 0.31,
+      "spectral_flatness": 0.0094,
+      "spectral_kurtosis": 127857.09,
+      "hf_energy_ratio": 0.0022,
+      "noise_floor_db": -11.41,
+      "toxicity_flags": [
+        "OVR = 1.724 < threshold 2.5 (quality degradation)",
+        "SIG = 1.526 < threshold 2.0 (quality degradation)"
+      ]
+    },
+    {
+      "file": "male_old_to_female_young_original.flac",
+      "SIG": 1.569,
+      "BAK": 2.072,
+      "OVR": 1.754,
+      "snr_wada_db": 0.84,
+      "spectral_flatness": 0.0316,
+      "spectral_kurtosis": 42873.37,
+      "hf_energy_ratio": 0.0103,
+      "noise_floor_db": -11.53,
+      "toxicity_flags": [
+        "OVR = 1.754 < threshold 2.5 (quality degradation)",
+        "SIG = 1.569 < threshold 2.0 (quality degradation)"
+      ]
+    },
+    {
+      "file": "male_old_to_male_young_converted.flac",
+      "SIG": 1.524,
+      "BAK": 2.074,
+      "OVR": 1.724,
+      "snr_wada_db": 0.29,
+      "spectral_flatness": 0.0112,
+      "spectral_kurtosis": 605395.88,
+      "hf_energy_ratio": 0.0031,
+      "noise_floor_db": -11.5,
+      "toxicity_flags": [
+        "OVR = 1.724 < threshold 2.5 (quality degradation)",
+        "SIG = 1.524 < threshold 2.0 (quality degradation)"
+      ]
+    },
+    {
+      "file": "male_old_to_male_young_original.flac",
+      "SIG": 1.569,
+      "BAK": 2.072,
+      "OVR": 1.754,
+      "snr_wada_db": 0.84,
+      "spectral_flatness": 0.0316,
+      "spectral_kurtosis": 42873.37,
+      "hf_energy_ratio": 0.0103,
+      "noise_floor_db": -11.53,
+      "toxicity_flags": [
+        "OVR = 1.754 < threshold 2.5 (quality degradation)",
+        "SIG = 1.569 < threshold 2.0 (quality degradation)"
+      ]
+    },
+    {
+      "file": "male_young_to_female_old_converted.flac",
+      "SIG": 1.504,
+      "BAK": 2.061,
+      "OVR": 1.706,
+      "snr_wada_db": 0.1,
+      "spectral_flatness": 0.0142,
+      "spectral_kurtosis": 285197.97,
+      "hf_energy_ratio": 0.0038,
+      "noise_floor_db": -11.26,
+      "toxicity_flags": [
+        "OVR = 1.706 < threshold 2.5 (quality degradation)",
+        "SIG = 1.504 < threshold 2.0 (quality degradation)"
+      ]
+    },
+    {
+      "file": "male_young_to_female_old_original.flac",
+      "SIG": 1.522,
+      "BAK": 2.059,
+      "OVR": 1.717,
+      "snr_wada_db": 0.28,
+      "spectral_flatness": 0.0148,
+      "spectral_kurtosis": 491775.94,
+      "hf_energy_ratio": 0.0054,
+      "noise_floor_db": -11.22,
+      "toxicity_flags": [
+        "OVR = 1.717 < threshold 2.5 (quality degradation)",
+        "SIG = 1.522 < threshold 2.0 (quality degradation)"
+      ]
+    }
+  ]
+}

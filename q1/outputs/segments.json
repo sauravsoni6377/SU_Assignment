@@ -1,0 +1,47 @@
+[
+  {
+    "start": 0.0075000000000000015,
+    "end": 0.29750000000000004,
+    "label": "unvoiced"
+  },
+  {
+    "start": 0.2975,
+    "end": 1.2874999999999999,
+    "label": "voiced"
+  },
+  {
+    "start": 1.2875,
+    "end": 1.8074999999999999,
+    "label": "unvoiced"
+  },
+  {
+    "start": 1.8075,
+    "end": 2.9875000000000003,
+    "label": "voiced"
+  },
+  {
+    "start": 2.9875000000000003,
+    "end": 3.4075,
+    "label": "unvoiced"
+  },
+  {
+    "start": 3.4075,
+    "end": 4.1975,
+    "label": "voiced"
+  },
+  {
+    "start": 4.197500000000001,
+    "end": 4.8075,
+    "label": "unvoiced"
+  },
+  {
+    "start": 4.8075,
+    "end": 5.6975,
+    "label": "voiced"
+  },
+  {
+    "start": 5.697500000000001,
+    "end": 5.9875,
+    "label": "unvoiced"
+  }
+]

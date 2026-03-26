@@ -1,0 +1,3 @@
+# Audio file manifest
+# filename | source | license | description
+sample.wav | synthetic (glottal + fricative model) | CC BY 4.0 / synthetic | ~6 s, 16 kHz mono

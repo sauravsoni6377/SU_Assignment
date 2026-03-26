@@ -1,0 +1,43 @@
+# AE Disentangler — proposed method (Nam et al., 2024)
+# Train with: python train.py --config configs/disentangler.yaml \
+#                             --backbone_ckpt results/baseline_best.pt
+
+mode: disentangler
+use_vae: false
+
+data:
+  root:         ./data/librispeech
+  train_split:  train-clean-100
+  eval_split:   test-clean
+  sample_rate:  16000
+  segment_ms:   2000.0
+  augment:      true           # same aug on x1/x2, different aug on x3
+  num_workers:  2
+
+model:
+  n_mels:    80
+  emb_dim:   256               # must match baseline
+  latent_dim: 128              # split: 64 speaker + 64 environment
+  grl_alpha:  1.0
+
+train:
+  epochs:          15
+  batch_size:      32
+  lr:              0.001
+  weight_decay:    1.0e-5
+  lr_step_epochs:  6
+  lr_gamma:        0.5
+  num_workers:     2
+  use_angular:     true
+  use_corr:        true
+  lambdas:
+    spk:    1.0
+    recons: 1.0
+    envenv: 1.0
+    envspk: 0.5             # λ_adv = 0.5 as in paper
+    corr:   1.0
+
+output:
+  dir: ./results
+
+device: auto
